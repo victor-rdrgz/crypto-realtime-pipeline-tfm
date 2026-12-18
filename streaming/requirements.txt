@@ -4,4 +4,4 @@ cloudpickle==2.2.1
 pandas==2.2.2
 ujson==5.10.0
 websockets==12.0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
